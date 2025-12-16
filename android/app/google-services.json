@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1074434758774",
+    "project_id": "warehouse-management-861ed",
+    "storage_bucket": "warehouse-management-861ed.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1074434758774:android:f03570bb3a651fb3e8a757",
+        "android_client_info": {
+          "package_name": "com.example.warehouse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6ugoJue6aeOaDwvTjxY2Jesr-VfPek_8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
