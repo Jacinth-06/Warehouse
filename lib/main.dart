@@ -3,7 +3,7 @@ import 'package:firebase_core/firebase_core.dart';
 import 'Grid.dart';
 import 'ML.dart';
 import 'Dashboard.dart';
-
+import 'Alert.dart';
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await Firebase.initializeApp();
@@ -45,6 +45,7 @@ class _MainShellState extends State<MainShell> {
     Dashboard(),
     WarehouseApp(),
     Prediction(),
+    StockAlertPage(),
   ];
 
   @override
@@ -100,6 +101,10 @@ class _MainShellState extends State<MainShell> {
                 BottomNavigationBarItem(
                   icon: Icon(Icons.psychology_alt_rounded),
                   label: 'ML',
+                ),
+                BottomNavigationBarItem(
+                  icon: Icon(Icons.insights_rounded),
+                  label: 'Alerts',
                 ),
               ],
             ),
